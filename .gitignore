@@ -1,0 +1,10 @@
+node_modules
+.DS_Store
+AGENTS.md
+dist
+.env.local
+.tmp
+coverage
+.env
+.yarn
+.idea
