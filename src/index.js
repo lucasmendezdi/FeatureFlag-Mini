@@ -22,3 +22,9 @@ export function flagGuard(flags, key, fn, fallback){
   if(flags.isOn(key)) return fn();
   return typeof fallback === 'function' ? fallback() : fallback;
 }
+export function parseBool(x){
+  if (x === true || x === false) return !!x;
+  if (x == null) return false;
+  const s = String(x).trim().toLowerCase();
+  return s === '1' || s === 'true' || s === 'yes' || s === 'on';
+}
