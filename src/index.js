@@ -18,6 +18,8 @@ export function fromEnv(prefix = 'FF_') {
   }
   return new FeatureFlags(out);
 }
+
+export { MemoryStore, LocalStorageStore } from './storage.js';
 export function flagGuard(flags, key, fn, fallback){
   if(flags.isOn(key)) return fn();
   return typeof fallback === 'function' ? fallback() : fallback;
