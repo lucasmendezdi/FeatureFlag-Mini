@@ -22,3 +22,4 @@ Notes
 -----
 - No runtime deps. Simple, tiny, boring.
 - Designed for small solo projects and demos.
+- API is intentionally small; PRs welcome but keep it minimal.
